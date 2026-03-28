@@ -31,16 +31,17 @@ L'utilisateur se connecte via **son compte Google** (ou Keycloak en variante) sa
 
 ### Création du projet et des identifiants OAuth2
 
-![Google Cloud projet](./screenshots/google-cloud-projet.png)
+<img width="992" height="645" alt="cloud-projet" src="https://github.com/user-attachments/assets/a38728d8-83e5-4b6b-947b-fd916e2629ec" />
 
-> *[INSÉREZ CAPTURE – Page "Identifiants" avec le client OAuth2 créé]*
+<img width="1920" height="718" alt="cloud-identifiants" src="https://github.com/user-attachments/assets/a32185c4-7c5b-4fd3-a6fe-04b9418a7115" />
+
+---
 
 ### URI de redirection autorisée
 
 ```
 http://localhost:8080/login/oauth2/code/google
 ```
-
 
 ---
 
@@ -49,11 +50,19 @@ http://localhost:8080/login/oauth2/code/google
 
 ### Page d'accueil
 
+<img width="1917" height="882" alt="app-login" src="https://github.com/user-attachments/assets/08671c50-aaf8-4c9c-9366-63675ba89c1f" />
+
+---
 
 ### Redirection vers Google (login)
 
+<img width="1920" height="882" alt="app-login2" src="https://github.com/user-attachments/assets/cb67ecae-56ea-4974-9e99-5129c5909848" />
+
+---
 
 ### Page profil après connexion
 
- 
+
+ <img width="1920" height="587" alt="app-profil" src="https://github.com/user-attachments/assets/6dc4de9d-956a-4d9c-8916-072518e9db18" />
+
 ---
